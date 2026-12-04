@@ -131,6 +131,33 @@ Videojuego desarrollado en C++ que presenta mecánicas de estrategia y supervive
 
 ---
 
+### 📌 Proyecto 4: Monitoreo Preoperatorio (Prototipo)
+[![Repo](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/samrodri911/Monitoreo-Preoperatorio)
+[![Demo](https://img.shields.io/badge/Demo-00B4D8?style=for-the-badge&logo=vercel&logoColor=white)](https://monitoreo-preoperatorio.vercel.app/login)
+
+Plataforma web (prototipo) de acompañamiento y monitoreo preoperatorio diseñada para guiar a pacientes y médicos durante la preparación quirúrgica.
+
+**Tech Stack:** Vue.js • TypeScript • Vite • Supabase • IA
+
+- 🔐 **Roles y Gestión Clínica:** Autenticación diferenciada para pacientes y médicos, formularios de registro quirúrgico y módulos multimedia por procedimiento.
+- 🤖 **Asistente Virtual (Sofi):** Integración de chatbot y asistente de voz con IA para resolver dudas y acompañar al paciente.
+- ⌚ **Simulación Wearable:** Interfaz interactiva en navegador que simula una manilla inteligente con indicadores LED, audio y controles para check-ins.
+
+---
+
+### 📌 Proyecto 5: Sistema de Gestión Veterinaria (Oracle SQL)
+
+Diseño, modelado de datos e implementación de una base de datos relacional para la gestión integral de una clínica veterinaria, cubriendo historiales médicos, consultas, cirugías, hospitalización, exámenes de laboratorio, vacunas e inventario.
+
+**Tech Stack:** Oracle SQL • PL/SQL • Modelado Entidad-Relación
+
+- 🗄️ **Modelado Relacional:** Arquitectura normalizada con llaves compuestas, integridad referencial y restricciones de negocio (`CHECK`, `REFERENCES`).
+- ⚙️ **Lógica en Base de Datos:** Desarrollo de procedimientos almacenados, funciones y cursores en PL/SQL para reportes clínicos, control de inventario y seguimiento de pacientes.
+
+</div>
+
+---
+
 ## 🌱 Actualmente aprendiendo
 
 - 🔄 Arquitecturas de microservicios
