@@ -5,7 +5,6 @@
 ### 💻 Ingenierio de Sistemas y Ciencias de la Computación 
 
 [![Pontificia Universidad Javeriana Cali](https://img.shields.io/badge/Universidad-Javeriana_Cali-003366?style=for-the-badge&logo=google-scholar&logoColor=white)](https://www.javerianacali.edu.co/)
-[![Semestre](https://img.shields.io/badge/Semestre-4°-00B4D8?style=for-the-badge)](https://github.com/samrodri911)
 [![Portafolio](https://img.shields.io/badge/Portafolio-FF6B6B?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://samrodri911.github.io/Portafolio/)
 
 </div>
