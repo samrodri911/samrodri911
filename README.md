@@ -127,7 +127,6 @@ Videojuego desarrollado en C++ que presenta mecánicas de estrategia y supervive
 
 **Tech Stack:** C++ x SFML
 
-</div>
 
 ---
 
