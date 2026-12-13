@@ -34,15 +34,17 @@ Soy un apasionado desarrollador en formación, actualmente cursando el 4° semes
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 </div>
 
-### Frontend Development
+### Frontend & Mobile Development
 <div align="center">
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -109,7 +111,22 @@ Marketplace inteligente que optimiza la experiencia de compra y venta mediante I
 
 ---
 
-### 📌 Proyecto 2: Inventario Web
+### 📌 Proyecto 2: Nexus Mortis
+[![Repo](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/samrodri911/Nexus-Mortis)
+[![Demo](https://img.shields.io/badge/Demo-00B4D8?style=for-the-badge&logo=vercel&logoColor=white)](https://nexus-mortis.vercel.app)
+
+Videojuego multiplataforma de deducción lógica offline-first inspirado en rompecabezas tipo Murdoku, donde el jugador asume el rol de un detective para ubicar sospechosos y objetos en una escena del crimen hasta descubrir al culpable mediante generación procedimental infinita.
+
+**Tech Stack:** Flutter • Dart • Flame Engine • Isar • IndexedDB • Just Audio • Vercel
+
+- 🧩 **Generación Procedimental:** Motor propio que crea tableros, zonas, narrativa y pistas bajo demanda con solver de solución única, validador de deducción humana (*human deduction replay*) y calibración automática de dificultad.
+- 🎮 **Arquitectura UI / Gameplay:** Separación limpia entre Flutter (navegación, menús, estadísticas, logros y onboarding) y Flame Engine (tablero interactivo en 2D, gestos, animaciones y efectos visuales).
+- 💾 **Persistencia Offline-First:** Almacenamiento local resiliente con Isar en nativo e IndexedDB en Web, incluyendo fallback automático en memoria para entornos restringidos.
+- 🚀 **Despliegue Web:** Configurado en Vercel con compilación release y CanvasKit local para carga rápida sin dependencias externas de CDN.
+
+---
+
+### 📌 Proyecto 3: Inventario Web
 [![Repo](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/samrodri911/Inventario)
 [![Demo](https://img.shields.io/badge/Demo-00B4D8?style=for-the-badge&logo=vercel&logoColor=white)](https://inventario-ymfk.vercel.app/login)
 
@@ -119,7 +136,7 @@ Sistema de gestión de inventario web con interfaz moderna e intuitiva. Permite 
 
 ---
 
-### 📌 Proyecto 3: The Last of Ants
+### 📌 Proyecto 4: The Last of Ants
 [![Repo](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/samrodri911/Game-Ants)
 
 Videojuego desarrollado en C++ que presenta mecánicas de estrategia y supervivencia.
@@ -129,7 +146,7 @@ Videojuego desarrollado en C++ que presenta mecánicas de estrategia y supervive
 
 ---
 
-### 📌 Proyecto 4: Monitoreo Preoperatorio (Prototipo)
+### 📌 Proyecto 5: Monitoreo Preoperatorio (Prototipo)
 [![Repo](https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github)](https://github.com/samrodri911/Monitoreo-Preoperatorio)
 [![Demo](https://img.shields.io/badge/Demo-00B4D8?style=for-the-badge&logo=vercel&logoColor=white)](https://monitoreo-preoperatorio.vercel.app/login)
 
@@ -143,7 +160,7 @@ Plataforma web (prototipo) de acompañamiento y monitoreo preoperatorio diseñad
 
 ---
 
-### 📌 Proyecto 5: Sistema de Gestión Veterinaria (Oracle SQL)
+### 📌 Proyecto 6: Sistema de Gestión Veterinaria (Oracle SQL)
 
 Diseño, modelado de datos e implementación de una base de datos relacional para la gestión integral de una clínica veterinaria, cubriendo historiales médicos, consultas, cirugías, hospitalización, exámenes de laboratorio, vacunas e inventario.
 
